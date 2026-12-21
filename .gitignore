@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Veritabanları (örnek veriyle yeniden üretilebilir)
+*.db
+test_dogrulama.db
+
+# OS
+.DS_Store
+Thumbs.db
