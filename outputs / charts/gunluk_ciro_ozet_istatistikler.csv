@@ -1,0 +1,2 @@
+﻿gun_sayisi,ortalama_gunluk_ciro_tl,medyan_gunluk_ciro_tl,std_sapma_ddof1_tl,std_yontemi,min_gunluk_ciro_tl,max_gunluk_ciro_tl
+91,5696.13,3796.0,6159.96,"Örneklem standart sapması (n - 1 paydalı, Pandas ddof=1)",0.0,35215.0
